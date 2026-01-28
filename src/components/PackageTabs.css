@@ -1,0 +1,24 @@
+/* components/HeaderTabs.css & PackageTabs.css */
+.package-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.package-tab {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 2px solid transparent;
+}
+
+.package-tab.active {
+  background: #667eea;
+  color: white;
+}
+
+.package-tab:hover {
+  background: #f1f5f9;
+}
